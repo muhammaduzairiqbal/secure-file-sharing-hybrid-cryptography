@@ -1,0 +1,16 @@
+Secure File Sharing — crypto test results (Node WebCrypto, same algorithms as the app)
+2026-12-23T04:40:21.061Z
+
+PASS  RSA-OAEP 2048 key pair generated — 68 ms
+PASS  Text file round-trip byte-identical
+PASS  SHA-256 integrity verified after decryption — 9d09defff30cfd40…
+PASS  Ciphertext differs from plaintext (really encrypted) — 69 B plain -> 85 B cipher (incl. 16 B GCM tag)
+PASS  1 MiB binary file round-trip byte-identical
+PASS  1 MiB SHA-256 integrity verified
+INFO  1 MiB encrypt 8 ms, decrypt+verify 5 ms (this machine, Node WebCrypto)
+PASS  Tampered ciphertext detected and rejected (AES-GCM tag)
+PASS  Wrong private key cannot unwrap/decrypt
+PASS  Modified SHA-256 fingerprint detected (mismatch)
+PASS  Same file encrypts differently each time (fresh AES key + IV)
+
+10 passed, 0 failed
